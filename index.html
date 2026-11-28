@@ -162,7 +162,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
           </section>
           <section class="blk"><h3 id="gT"></h3><p id="gD"></p></section>
           <section class="blk"><h3>당신이 좋아할 만한 성경구절</h3><p class="quote" id="verse"></p></section>
-          <section class="blk"><h3 id="prT"></h3><p class="quote" id="pray"></p></section>
+          <section class="blk"><h3 id="prT"></h3><p class="alias">😆 유형별 성격을 재미있게 비튼 유머 기도예요 (IVF 원본)</p><p class="quote" id="pray"></p></section>
           <section class="blk"><h3 id="whyT"></h3><p class="alias" id="whyA"></p><ul class="diff" id="why"></ul></section>
           <section class="blk"><h3>더 알아보기</h3><p id="read"></p></section>
           <details><summary>힌트 다시 보기</summary><ol class="hints" id="rHints"></ol></details>
@@ -271,7 +271,7 @@ function showSolved(anim){
   paintGauge(p.t);
   $("gT").textContent="당신의 은사: "+d.g; $("gD").textContent=d.gd;
   $("verse").textContent="“"+d.v+"”"; const s=document.createElement("small"); s.textContent=d.vr; $("verse").append(s);
-  $("prT").textContent=p.t+"는 이렇게 기도해요"; $("pray").textContent="“"+d.pr+"”";
+  $("prT").textContent=p.t+"는 이렇게 기도해요 🤭"; $("pray").textContent="“"+d.pr+"” 😂";
   $("read").textContent=d.rd;
   paintWhy(); fillHints($("rHints"),true);
   makeCard(cur);
